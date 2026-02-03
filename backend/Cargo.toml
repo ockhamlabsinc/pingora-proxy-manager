@@ -22,7 +22,7 @@ tower-http = { version = "0.6.7", features = ["cors", "fs", "trace"] }
 x509-parser = "0.18.0"
 bytes = "1.11.0"
 bcrypt = "0.17.1"
-jsonwebtoken = { version = "10.2.0", features = ["pem", "use_pem", "rust_crypto"] }
+jsonwebtoken = { version = "10.3.0", features = ["pem", "use_pem", "rust_crypto"] }
 axum-extra = { version = "0.12.2", features = ["typed-header", "multipart"] }
 dotenvy = "0.15.7"
 tracing-appender = "0.2.4"
